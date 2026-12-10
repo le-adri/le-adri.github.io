@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="logo.webp">
+<title>Confidentialité de Galaxy Idle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+  /* Une page de texte à une colonne, aux couleurs du jeu (un seul thème, sombre, choisi exprès) */
+  :root {
+    --fond: #0b0d21;
+    --carte: #14173a;
+    --bordure: #2a2f63;
+    --texte: #e8ecff;
+    --texte-doux: #a6aed3;
+    --or: #ffd36b;
+    --violet: #a99dff;
+    --police-titre: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+    --police-texte: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--fond);
+    color: var(--texte);
+    font-family: var(--police-texte);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 40px 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  header img {
+    width: 64px;
+    height: 64px;
+    flex: none;
+  }
+
+  .surtitre {
+    margin: 0;
+    font-family: var(--police-titre);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--violet);
+  }
+
+  h1 {
+    margin: 2px 0 0;
+    font-family: var(--police-titre);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  .date {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: var(--texte-doux);
+  }
+
+  .resume {
+    margin: 0;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: var(--carte);
+    border: 1px solid var(--bordure);
+    font-size: 18px;
+  }
+
+  .resume strong {
+    color: var(--or);
+    font-weight: 600;
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  h2 {
+    margin: 0;
+    font-family: var(--police-titre);
+    font-size: 20px;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  p {
+    margin: 0;
+    max-width: 65ch;
+  }
+
+  .tableau {
+    overflow-x: auto;
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+
+  th, td {
+    padding: 10px 14px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    font-weight: 600;
+    color: var(--texte-doux);
+    background: var(--carte);
+  }
+
+  tr + tr td {
+    border-top: 1px solid var(--bordure);
+  }
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .adresse {
+    font-weight: 600;
+    color: var(--or);
+    user-select: all;
+    overflow-wrap: anywhere;
+  }
+
+  button {
+    font: inherit;
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--violet);
+    background: transparent;
+    color: var(--texte);
+    cursor: pointer;
+  }
+
+  button:focus-visible {
+    outline: 2px solid var(--or);
+    outline-offset: 2px;
+  }
+
+  .lien-langue,
+  section a {
+    color: var(--violet);
+  }
+
+  .separation {
+    width: 100%;
+    margin: 8px 0;
+    border: 0;
+    border-top: 1px solid var(--bordure);
+  }
+
+  .version-anglaise {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  footer {
+    font-size: 14px;
+    color: var(--texte-doux);
+  }
+</style>
+</head>
+<body style="margin: 0">
+
+<main class="page">
+  <header>
+    <img src="logo.webp" alt="Logo de Galaxy Idle">
+    <div>
+      <p class="surtitre">Galaxy Idle</p>
+      <h1>Politique de confidentialité</h1>
+      <p class="date">Dernière mise à jour : 10 décembre 2026 · <a class="lien-langue" href="#english" lang="en">English version</a></p>
+    </div>
+  </header>
+
+  <p class="resume">Galaxy Idle est un jeu qui fonctionne sur votre appareil. <strong>Le jeu lui-même ne collecte aucune donnée</strong> ; seuls les classements, facultatifs, passent par Google Play Jeux.</p>
+
+  <section>
+    <h2>Données collectées</h2>
+    <p>Par le jeu lui-même : aucune. Le jeu ne demande pas de compte, n'a pas de serveur, ne collecte aucune donnée personnelle, n'affiche pas de publicité et n'utilise aucun outil de mesure d'audience.</p>
+  </section>
+
+  <section>
+    <h2>Les classements (Google Play Jeux)</h2>
+    <p>Depuis la version 1.25, le jeu propose des classements, gérés par Google Play Jeux (Google Play Games Services). Ils sont facultatifs : sans connexion à Play Jeux, rien n'est envoyé, et tout le reste du jeu marche pareil.</p>
+    <p>Si vous êtes connecté à Play Jeux, le jeu envoie vos records à Google Play Jeux : le record de la mission astéroïdes, les records de vitesse pour débloquer chaque système, les atomes gagnés depuis le début (en puissance de 10) et la matière noire gagnée depuis le début. Google les relie à votre profil Play Jeux (pseudo et avatar), et les montre aux autres joueurs dans les classements, selon les réglages de visibilité de votre profil. Le jeu reçoit votre pseudo pour l'afficher dans l'écran des statistiques, mais ne le garde pas.</p>
+    <p>D'après Google, Play Jeux collecte aussi des données d'analyse et de diagnostic, pour améliorer la stabilité de ses outils, et chiffre les données en transit (HTTPS). Ces données sont traitées par Google selon ses propres <a href="https://policies.google.com/privacy">règles de confidentialité</a>. Vous pouvez supprimer vos données de jeu depuis <a href="https://play.google.com/games/profile">votre profil Play Jeux</a> ou <a href="https://myaccount.google.com">votre compte Google</a>.</p>
+  </section>
+
+  <section>
+    <h2>Sauvegarde de la partie</h2>
+    <p>Votre progression est enregistrée uniquement sur votre appareil. Elle n'est envoyée nulle part, sauf les records des classements, si vous êtes connecté à Play Jeux. Elle est effacée si vous désinstallez le jeu ou si vous effacez ses données.</p>
+    <div class="tableau">
+      <table>
+        <thead>
+          <tr><th scope="col">Ce que le jeu enregistre</th><th scope="col">Où</th><th scope="col">Envoyé à quelqu'un ?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Atomes, astres, améliorations, matière noire, succès</td><td>Sur votre appareil</td><td>Jamais</td></tr>
+          <tr><td>Statistiques de jeu (temps de jeu, touchers, soleils attrapés, Big Bang)</td><td>Sur votre appareil</td><td>Jamais</td></tr>
+          <tr><td>Réglages (langue, écriture des nombres, animations, vibrations, sons)</td><td>Sur votre appareil</td><td>Jamais</td></tr>
+          <tr><td>Records des classements (mission, vitesse vers chaque système, atomes et matière noire gagnés depuis le début)</td><td>Sur votre appareil</td><td>À Google Play Jeux, seulement si vous êtes connecté</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Le « code de sauvegarde » des paramètres est fabriqué sur votre appareil, à partir de votre progression. Il n'est envoyé nulle part : c'est vous qui le copiez et choisissez où le garder.</p>
+  </section>
+
+  <section>
+    <h2>Connexion internet</h2>
+    <p>Le jeu n'a pas besoin d'internet pour fonctionner et n'a pas de serveur. Seuls les classements, si vous êtes connecté à Play Jeux, échangent des données avec Google.</p>
+    <p>Pour savoir si une nouvelle version existe, le jeu le demande à l'application Google Play installée sur votre appareil. C'est Google Play qui vérifie auprès de Google, selon les conditions d'utilisation de Google Play. D'après Google, il utilise pour cela des informations sur l'appareil et la version du jeu, chiffrées et non transmises à des tiers. Le jeu lui-même ne reçoit et ne garde aucune de ces informations.</p>
+  </section>
+
+  <section>
+    <h2>Enfants</h2>
+    <p>Le jeu lui-même ne collecte aucune donnée, quel que soit l'âge du joueur. La connexion à Google Play Jeux suit les règles des comptes Google, y compris pour les enfants.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Pour toute question sur cette politique :</p>
+    <div class="contact">
+      <span class="adresse">aldengames03@gmail.com</span>
+      <button type="button" class="copier" data-fait="Adresse copiée" data-selection="Adresse sélectionnée">Copier l'adresse</button>
+    </div>
+  </section>
+
+  <hr class="separation">
+
+  <div lang="en" class="version-anglaise">
+    <header id="english">
+      <div>
+        <p class="surtitre">Galaxy Idle</p>
+        <h1>Privacy Policy</h1>
+        <p class="date">Last updated: December 10, 2026</p>
+      </div>
+    </header>
+
+    <p class="resume">Galaxy Idle is a game that runs on your device. <strong>The game itself does not collect any data</strong>; only the optional leaderboards go through Google Play Games.</p>
+
+    <section>
+      <h2>Data collected</h2>
+      <p>By the game itself: none. The game does not ask for an account, has no server, does not collect any personal data, does not show ads and does not use any analytics tool.</p>
+    </section>
+
+    <section>
+      <h2>Leaderboards (Google Play Games)</h2>
+      <p>Since version 1.25, the game offers leaderboards, run by Google Play Games (Google Play Games Services). They are optional: if you are not signed in to Play Games, nothing is sent, and the rest of the game works the same.</p>
+      <p>If you are signed in to Play Games, the game sends your records to Google Play Games: the asteroid mission record, the speed records for unlocking each system, the atoms earned since the beginning (as a power of 10) and the dark matter earned since the beginning. Google links them to your Play Games profile (gamer name and avatar), and shows them to other players on the leaderboards, according to your profile's visibility settings. The game receives your gamer name to display it on the statistics screen, but does not keep it.</p>
+      <p>According to Google, Play Games also collects analytics and diagnostics data to improve the stability of its tools, and encrypts data in transit (HTTPS). This data is processed by Google under its own <a href="https://policies.google.com/privacy">privacy policy</a>. You can delete your games data from <a href="https://play.google.com/games/profile">your Play Games profile</a> or <a href="https://myaccount.google.com">your Google Account</a>.</p>
+    </section>
+
+    <section>
+      <h2>Game save</h2>
+      <p>Your progress is stored only on your device. It is never sent anywhere, except the leaderboard records, if you are signed in to Play Games. It is erased if you uninstall the game or clear its data.</p>
+      <div class="tableau">
+        <table>
+          <thead>
+            <tr><th scope="col">What the game stores</th><th scope="col">Where</th><th scope="col">Sent to anyone?</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Atoms, celestial bodies, upgrades, dark matter, achievements</td><td>On your device</td><td>Never</td></tr>
+            <tr><td>Game statistics (play time, taps, suns caught, Big Bangs)</td><td>On your device</td><td>Never</td></tr>
+            <tr><td>Settings (language, number format, animations, vibrations, sounds)</td><td>On your device</td><td>Never</td></tr>
+            <tr><td>Leaderboard records (mission, speed to each system, atoms and dark matter earned since the beginning)</td><td>On your device</td><td>To Google Play Games, only if you are signed in</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The "save code" in the settings is created on your device from your progress. It is never sent anywhere: you copy it yourself and choose where to keep it.</p>
+    </section>
+
+    <section>
+      <h2>Internet connection</h2>
+      <p>The game does not need the internet to work and has no server. Only the leaderboards, if you are signed in to Play Games, exchange data with Google.</p>
+      <p>To find out whether a new version exists, the game asks the Google Play app installed on your device. Google Play checks with Google, under the Google Play Terms of Service. According to Google, it uses information about the device and the game version for this, encrypted and not shared with third parties. The game itself does not receive or keep any of this information.</p>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>The game itself does not collect any data, whatever the player's age. Signing in to Google Play Games follows the rules of Google Accounts, including for children.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>For any question about this policy:</p>
+      <div class="contact">
+        <span class="adresse">aldengames03@gmail.com</span>
+        <button type="button" class="copier" data-fait="Address copied" data-selection="Address selected">Copy address</button>
+      </div>
+    </section>
+  </div>
+
+  <footer>Galaxy Idle, jeu incrémental spatial pour Android · a space idle game for Android.</footer>
+</main>
+
+<script>
+  // Chaque bouton copie l'adresse e-mail qui est juste avant lui ;
+  // si le navigateur refuse, l'adresse est sélectionnée pour un copier à la main
+  document.querySelectorAll(".copier").forEach(function (bouton) {
+    bouton.addEventListener("click", function () {
+      var adresse = bouton.previousElementSibling;
+      function selectionner() {
+        var plage = document.createRange();
+        plage.selectNodeContents(adresse);
+        var selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(plage);
+        bouton.textContent = bouton.dataset.selection;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(adresse.textContent).then(function () {
+          bouton.textContent = bouton.dataset.fait;
+        }, selectionner);
+      } else {
+        selectionner();
+      }
+    });
+  });
+</script>
+</body>
+</html>

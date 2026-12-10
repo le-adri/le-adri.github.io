@@ -1,0 +1,11 @@
+# Le site de Galaxy Idle
+
+Ce dépôt est servi par GitHub Pages à l'adresse https://le-adri.github.io/ (dépôt **public** : il ne contient que ces pages, pas le code du jeu, qui reste dans le dépôt privé `galaxy-idle`).
+
+Il existe pour l'écran de consentement de Google Cloud (Google Auth Platform → Branding), qui demande une page d'accueil et une politique de confidentialité sur un domaine qui appartient au développeur (décembre 2026, version 1.25 et ses classements Google Play Jeux).
+
+- `index.html` : la page d'accueil (français et anglais), avec le lien vers le Play Store.
+- `politique-de-confidentialite.html` : une **copie** de `galaxy-idle/docs/politique-de-confidentialite.html`. Quand la politique change dans le jeu, la recopier : `bash outils/copier-politique.sh <chemin vers galaxy-idle>/docs/politique-de-confidentialite.html`, puis pousser.
+- `logo.webp` : le logo du jeu (copie de `galaxy-idle/www/logo.webp`).
+- `.nojekyll` : GitHub Pages sert les fichiers tels quels.
+- Le fichier de vérification de Google Search Console (`google….html`), s'il est là, ne doit pas être supprimé : il prouve à Google que le domaine `le-adri.github.io` appartient à l'auteur.
