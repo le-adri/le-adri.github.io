@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="logo.webp">
+<title>Supprimer vos données · Galaxy Idle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+  /* Une page de texte à une colonne, aux couleurs du jeu (un seul thème, sombre, choisi exprès) */
+  :root {
+    --fond: #0b0d21;
+    --carte: #14173a;
+    --bordure: #2a2f63;
+    --texte: #e8ecff;
+    --texte-doux: #a6aed3;
+    --or: #ffd36b;
+    --violet: #a99dff;
+    --police-titre: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+    --police-texte: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--fond);
+    color: var(--texte);
+    font-family: var(--police-texte);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 40px 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  header img {
+    width: 64px;
+    height: 64px;
+    flex: none;
+  }
+
+  .surtitre {
+    margin: 0;
+    font-family: var(--police-titre);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--violet);
+  }
+
+  h1 {
+    margin: 2px 0 0;
+    font-family: var(--police-titre);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  .date {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: var(--texte-doux);
+  }
+
+  .resume {
+    margin: 0;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: var(--carte);
+    border: 1px solid var(--bordure);
+    font-size: 18px;
+  }
+
+  .resume strong {
+    color: var(--or);
+    font-weight: 600;
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  h2 {
+    margin: 0;
+    font-family: var(--police-titre);
+    font-size: 20px;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  p {
+    margin: 0;
+    max-width: 65ch;
+  }
+
+  .tableau {
+    overflow-x: auto;
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+
+  th, td {
+    padding: 10px 14px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    font-weight: 600;
+    color: var(--texte-doux);
+    background: var(--carte);
+  }
+
+  tr + tr td {
+    border-top: 1px solid var(--bordure);
+  }
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .adresse {
+    font-weight: 600;
+    color: var(--or);
+    user-select: all;
+    overflow-wrap: anywhere;
+  }
+
+  button {
+    font: inherit;
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--violet);
+    background: transparent;
+    color: var(--texte);
+    cursor: pointer;
+  }
+
+  button:focus-visible {
+    outline: 2px solid var(--or);
+    outline-offset: 2px;
+  }
+
+  .lien-langue,
+  section a {
+    color: var(--violet);
+  }
+
+  .separation {
+    width: 100%;
+    margin: 8px 0;
+    border: 0;
+    border-top: 1px solid var(--bordure);
+  }
+
+  .version-anglaise {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  footer {
+    font-size: 14px;
+    color: var(--texte-doux);
+  }
+</style>
+</head>
+<body style="margin: 0">
+<!-- La page « suppression des données » demandée par le formulaire « Sécurité des données » du Play Store -->
+<main class="page">
+  <header>
+    <img src="logo.webp" alt="Logo de Galaxy Idle">
+    <div>
+      <p class="surtitre">Galaxy Idle : Big Bang</p>
+      <h1>Supprimer vos données</h1>
+      <p class="date">Dernière mise à jour : 10 décembre 2026 · <a class="lien-langue" href="#english" lang="en">English version</a></p>
+    </div>
+  </header>
+
+  <p class="resume">Galaxy Idle n'a <strong>ni serveur ni compte</strong> : nous ne gardons aucune donnée sur vous. Il y a seulement deux endroits où vos données peuvent se trouver.</p>
+
+  <section>
+    <h2>1. Votre partie, sur votre téléphone</h2>
+    <p>Votre progression et vos réglages sont enregistrés uniquement sur votre appareil. Pour les supprimer : <strong>Paramètres d'Android → Applications → Galaxy Idle → Stockage → Effacer les données</strong>, ou désinstallez le jeu. Tout est supprimé aussitôt, rien n'est conservé.</p>
+  </section>
+
+  <section>
+    <h2>2. Les classements, chez Google Play Jeux</h2>
+    <p>Seulement si vous vous êtes connecté à Google Play Jeux : vos records (mission astéroïdes, vitesse vers chaque système, atomes et matière noire gagnés depuis le début) sont gardés par Google, avec votre profil Play Jeux (pseudo et avatar).</p>
+    <p>Pour les supprimer : ouvrez <strong>l'application Google Play Jeux → votre profil → Paramètres → Supprimer le profil et les données de jeu</strong>, ou passez par <a href="https://play.google.com/games/profile">votre profil Play Jeux</a> ou <a href="https://myaccount.google.com">votre compte Google</a>. C'est Google qui supprime ces données, selon ses propres <a href="https://policies.google.com/privacy">règles de confidentialité</a> ; Galaxy Idle n'en garde aucune copie.</p>
+  </section>
+
+  <section>
+    <h2>Une question ?</h2>
+    <p>Écrivez-nous :</p>
+    <div class="contact">
+      <span class="adresse">aldengames03@gmail.com</span>
+    </div>
+    <p><a href="politique-de-confidentialite.html">Politique de confidentialité</a> · <a href="./">Galaxy Idle</a></p>
+  </section>
+
+  <div lang="en">
+    <header id="english">
+      <div>
+        <p class="surtitre">Galaxy Idle: Big Bang</p>
+        <h1>Delete your data</h1>
+        <p class="date">Last updated: December 10, 2026</p>
+      </div>
+    </header>
+
+    <p class="resume">Galaxy Idle has <strong>no server and no account</strong>: we keep no data about you. Your data can only be in two places.</p>
+
+    <section>
+      <h2>1. Your game, on your phone</h2>
+      <p>Your progress and settings are stored only on your device. To delete them: <strong>Android Settings → Apps → Galaxy Idle → Storage → Clear data</strong>, or uninstall the game. Everything is deleted right away; nothing is kept.</p>
+    </section>
+
+    <section>
+      <h2>2. Leaderboards, at Google Play Games</h2>
+      <p>Only if you signed in to Google Play Games: your records (asteroid mission, speed to each system, atoms and dark matter earned since the beginning) are kept by Google, with your Play Games profile (gamer name and avatar).</p>
+      <p>To delete them: open <strong>the Google Play Games app → your profile → Settings → Delete profile and game data</strong>, or use <a href="https://play.google.com/games/profile">your Play Games profile</a> or <a href="https://myaccount.google.com">your Google Account</a>. Google deletes this data under its own <a href="https://policies.google.com/privacy">privacy policy</a>; Galaxy Idle keeps no copy.</p>
+    </section>
+
+    <section>
+      <h2>Any question?</h2>
+      <p>Write to us:</p>
+      <div class="contact">
+        <span class="adresse">aldengames03@gmail.com</span>
+      </div>
+      <p><a href="politique-de-confidentialite.html">Privacy policy</a> · <a href="./">Galaxy Idle</a></p>
+    </section>
+  </div>
+</main>
+</body>
+</html>
